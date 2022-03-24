@@ -1,5 +1,3 @@
-# Authentication
-
 ## `pixNode.authenticate.login()`
 
 ### Description
