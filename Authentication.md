@@ -29,7 +29,7 @@ loginCredential {
 
 ### Usage
 
-```
+```javascript
 pixNode.authenticate.login((res, err) => {
     if(err) throw err;
 
