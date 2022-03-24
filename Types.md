@@ -83,5 +83,45 @@ class userInfomation {
 
 ## `pixNode.types.tag`
 
+Contains name of a tag in Japanese and its corresponding translated name.
+
+Language of translated name is controlled by [`pixNode.types.accountInformation.language`](#pixnodetypesaccountinformation).
+
+### Definition
+
 ```typescript
+class tag {
+    name: string,
+    translated_name: string
+}
+```
+
+### Example
+
+```javascript
+{
+    name: "初音ミク",
+    translated_name: "Hatsune Miku"
+}
+```
+
+## `pixNode.types.illustration`
+
+### Definition
+
+```typescript
+ class illustration {
+    id: number;               // Illustration ID
+    title: string;            // Illustration title
+    type: string;             // Illustration type: illustration, manga or novel
+    caption: string;          // Illustration description
+    restrict: number;         // 
+    user: userInformation;    // Creator information
+    tags: Array<tag>;         // Illustration tags
+    create_date: string;      // Create date in ISO format (YYYY-MM-DDThh:mm:ss+hh:ss), for example 2022-03-20T18:37:35+09:00
+    page_count: number;       // How many pages (images) does the illustration have in total
+    sanity_level: number;     // Possibly R-18G?
+    x_restrict: number;       // R-XX rating
+    is_bookmarked: boolean;   // Whether the illustration is bookmarked by current user or not
+}
 ```
