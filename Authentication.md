@@ -4,7 +4,7 @@
 
 Login to a Pixiv account.
 
-The `res` argument in callback is an `pixNode.types.loginCredential` object, more details [here](types#pixnodetypeslogincredential)
+The `res` argument in callback is an `pixNode.types.loginCredential` object, more details [here](types#pixnodetypeslogincredential).
 
 ### Usage
 
