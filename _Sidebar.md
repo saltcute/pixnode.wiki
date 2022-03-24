@@ -1,3 +1,3 @@
-# [Home](home)
+## [Home](home)
 
-## [Authentication](authentication)
+### [Authentication](authentication)
