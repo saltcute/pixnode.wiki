@@ -43,3 +43,13 @@ Use a refresh token to obtain a new login session.
 
 The `res` object in callback is the same as that in the [`pixNode.authenticate.login()`](#pixnodeauthenticatelogin) method.
 
+### Usage
+
+```javascript
+pixNode.authenticate.login((res) => {
+    let your_refresh_token = res.refresh_token;
+    pixNode.authenticate.refresh(your_refresh_token, (res) => {
+        console.log(res); //pixNode.types.loginCredential object
+    })
+})
+```
