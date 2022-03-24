@@ -4,7 +4,7 @@
 
 Login to a Pixiv account.
 
-The `res` object in callback is an `pixNode.types.loginCredential` object which look somewhere like this:
+The `res` object in callback is an `pixNode.types.loginCredential` object which looked something like this:
 
 ```javascript
 loginCredential {
