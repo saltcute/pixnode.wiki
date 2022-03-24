@@ -25,7 +25,7 @@ class loginCredential {
 }
 ```
 
-## `pixNode.types.accoutInformation`
+## `pixNode.types.accountInformation`
 
 Subclass of [`pixNode.types.userInformation`](#pixnodetypesuserinformation), contains detail information of current logged in user.
 
