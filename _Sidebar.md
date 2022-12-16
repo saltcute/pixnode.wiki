@@ -1,13 +1,13 @@
-# [Home](./home)
+# [Home](/Hexona69/pixnode/wiki/home)
 
 ## Methods
 
-### [Authentication](./authentication)
+### [Authentication](/Hexona69/pixnode/wiki/authentication)
 
-### [Fetch](./fetch)
+### [Fetch](/Hexona69/pixnode/wiki/fetch)
 
-### [Modify](./modify)
+### [Modify](/Hexona69/pixnode/wiki/modify)
 
-## [Types](./types)
+## [Types](/Hexona69/pixnode/wiki/types)
 
-## [Constants](./constants)
+## [Constants](/Hexona69/pixnode/wiki/constants)
