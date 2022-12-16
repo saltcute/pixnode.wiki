@@ -1,13 +1,13 @@
-# [Home](home)
+# [Home](./home)
 
 ## Methods
 
-### [Authentication](authentication)
+### [Authentication](./authentication)
 
-### [Fetch](fetch)
+### [Fetch](./fetch)
 
-### [Modify](modify)
+### [Modify](./modify)
 
-## [Types](types)
+## [Types](./types)
 
-## [Constants](constants)
+## [Constants](./constants)
