@@ -1,4 +1,4 @@
-## `pixNode.types.loginCredential`
+## `pixnode.types.loginCredential`
 
 Contains essential information to pass Pixiv identity validation and user information.
 
@@ -20,12 +20,12 @@ class loginCredential {
     access_token: '_Wl0###################WbZy5LdUr-o8NZkzbi6o',
     refresh_token: 'P#########################################8',
                                     // Keep this secret! Refresh token doesn't appear to change when session is refreshed or created
-    expire_time: 1648021956,        //UNIX timestamp indicating when the access token will expire
+    expire_time: 1648021956,        // UNIX timestamp indicating when the access token will expire
     user: new pixNode.types.userInformation()
 }
 ```
 
-## `pixNode.types.accountInformation`
+## `pixnode.types.accountInformation`
 
 Subclass of [`pixNode.types.userInformation`](#pixnodetypesuserinformation), contains detail information of current logged in user.
 
@@ -57,7 +57,7 @@ class accountInformation extends userInformation {
 }
 ```
 
-## `pixNode.types.userInformation`
+## `pixnode.types.userInformation`
 
 Contains basic user information like user id or account name.
 
@@ -81,7 +81,7 @@ class userInfomation {
 }
 ```
 
-## `pixNode.types.tag`
+## `pixnode.types.tag`
 
 Contains name of a tag in Japanese and its corresponding translated name.
 
@@ -105,7 +105,7 @@ class tag {
 }
 ```
 
-## `pixNode.types.illustration`
+## `pixnode.types.illustration`
 
 ### Definition
 
